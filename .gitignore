@@ -1,0 +1,11 @@
+# Sensitive files
+.env
+config.php
+db_connect.php
+
+# Folders to ignore
+/vendor
+/node_modules
+db_connect.php
+login_process.php
+config.php
